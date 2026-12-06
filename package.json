@@ -1,0 +1,44 @@
+{
+  "name": "nazim-portfolio-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.13.0 || ^24.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "preview": "node scripts/preview.js",
+    "migrate": "node scripts/migrate.js",
+    "admin:create": "node scripts/create-admin.js",
+    "seed": "node scripts/seed.js",
+    "drafts:prepare": "node scripts/prepare-upgrade-drafts.js",
+    "lint": "eslint .",
+    "test": "node --test --test-concurrency=1 tests/*.test.js",
+    "test:integration": "node --test --test-concurrency=1 tests/integration/*.test.js",
+    "test:browser": "node tests/browser/workflow.mjs",
+    "test:public": "node tests/browser/public_workflow.mjs",
+    "check": "npm run lint && npm test"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.0.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.0",
+    "file-type": "^21.0.0",
+    "helmet": "^8.1.0",
+    "multer": "^2.0.2",
+    "mysql2": "^3.14.0",
+    "pino": "^10.0.0",
+    "sharp": "^0.35.5",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "eslint": "^10.13.0",
+    "supertest": "^7.1.0"
+  }
+}
